@@ -42,7 +42,7 @@
     <licenses>
         <license>
             <name>Eclipse Foundation Specification License – v2.0</name>
-            <url>https://www.eclipse.org/legal/efsl/</url>
+            <url>https://www.eclipse.org/legal/efsl/efsl.html</url>
             <distribution>repo</distribution>
         </license>
     </licenses>
